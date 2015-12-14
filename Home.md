@@ -27,6 +27,7 @@
 - Regarding the GBCE all share index, I assumed the prices of the stocks in the geometric mean being the stock price calculated over the last 15 minutes trades (as in the other point of the exercise) for every stock.
 
 **Development**
+
 The project is developed as a SE Java application, with only the JRE library and another one I added for String utility methods (see note at the bottom).
 
 I didn't know if no user interface at all was required or a textual one was needed, therefore i developed the little java program with a textual interface (it was fun, although it would have required more time to really make it user-safe).
